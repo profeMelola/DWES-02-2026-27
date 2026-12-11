@@ -19,7 +19,7 @@ La biblioteca quiere registrar las devoluciones desde el listado de libros.
 
 - Cada fila del listado incluye un botón **Devolver**, que ejecuta `POST /libros/devolver/{isbn}` y **suma un ejemplar** al libro.
 - Si la devolución se realiza, el listado muestra un mensaje de éxito con los ejemplares que tiene ahora el libro.
-- Un libro no puede tener **más de 99 ejemplares**. Debe validarse como regla de negocio en el servidor. Si se incumple, el listado muestra un mensaje de error y los ejemplares no cambian.
+- Un libro no puede tener **más de 99 ejemplares**. Debe validarse como regla de negocio en el servidor (LimiteEjemplaresException). Si se incumple, el listado muestra un mensaje de error y los ejemplares no cambian.
 - Si un libro tiene 99 ejemplares, en su columna se muestra **Completo**. El botón Devolver sigue activo.
 
 **Comprueba que:**
